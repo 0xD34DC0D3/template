@@ -7,7 +7,7 @@ require (
 	github.com/inngest/inngestgo v0.16.5
 	github.com/joho/godotenv v1.5.1
 	github.com/pressly/goose/v3 v3.30.1
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.63.0
 )
 
 require (
