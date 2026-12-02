@@ -6,7 +6,7 @@ require (
 	github.com/0xD34DC0D3/voodoo v0.0.0
 	github.com/inngest/inngestgo v0.16.5
 	github.com/joho/godotenv v1.5.1
-	github.com/pressly/goose/v3 v3.30.1
+	github.com/pressly/goose/v3 v3.30.2
 	modernc.org/sqlite v1.62.0
 )
 
